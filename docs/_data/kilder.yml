@@ -2302,3 +2302,89 @@
   status: Historisk
   relevans: Bergen kommune flyttet i 2004 servermiljøet for administrasjon og skole til Linux, etter et bystyrevedtak fra 2001 om at åpen programvare skal vurderes ved alle anskaffelser; planene for Linux på arbeidsflatene ble senere satt på vent, noe som gjør saken til en nyttig erfaring om hva som lyktes og hva som ikke gjorde det
   merknad: Leverandørens egen pressemelding. Utsettelsen av Linux på klientene i 2006 er omtalt av blant andre eWeek. Bør suppleres med en norsk kilde eller evaluering hvis en finnes
+- id: K179
+  tittel: Demokratiløftet
+  avsender: Stiftelsen Fritt Ord
+  lenke: https://frittord.no/nb/prosjekter/ytringsfrihet-og-teknologi/demokratiloftet
+  kildetype: Eksempel og initiativ
+  opphav: Norge
+  tema:
+  - Digital suverenitet
+  - Bidrag og bærekraft
+  - Eksempler fra offentlig sektor
+  sprak: Norsk
+  prioritet: Middels
+  status: Gjeldende
+  relevans: Norsk dugnad fra 2026 som skal bygge demokratisk digital infrastruktur av gjenbrukbare byggeklosser med åpen kildekode etter Digital Public Goods Standard, med Digdir som koordinator mot offentlig sektor; aktuelt eksempel på åpen kildekode som digitalt fellesgode og alternativ til kommersielle plattformer
+  merknad: Igangsatt 1. september 2026 av sekretariatet for Alliansen for digitale fellesgoder, Fritt Ord, Norges idrettsforbund og SimulaMet. Prosjektsiden er udatert. Oppdater når felles infrastruktur implementeres (planlagt fra tidlig 2027). Henger sammen med K025
+- id: K180
+  tittel: Kan åpen kildekode utfordre big tech?
+  avsender: Digital Norway
+  lenke: https://digitalnorway.com/aktuelt/kan-apen-kildekode-utfordre-big-tech
+  kildetype: Nyhet, artikkel og debatt
+  opphav: Europa (land)
+  tema:
+  - Digital suverenitet
+  - Eksempler fra offentlig sektor
+  - Bruk og vurdering
+  sprak: Norsk
+  prioritet: Middels
+  status: Gjeldende
+  relevans: Oversikt fra desember 2026 over hvorfor offentlige aktører i Europa går over til åpen kildekode, med Aarhus kommune, Schleswig-Holstein og Nederland som eksempler; begrunnelsene er suverenitet etter USAs sanksjoner mot ICC, lavere og mer forutsigbare kostnader, mindre leverandøravhengighet og sikkerhet
+  merknad: Publisert 1. desember 2026 av redaksjonen i Digital Norway. Hovedkilden er Gina Plat, som jobber i OpenProject og tidligere ledet kontoret for åpen kildekode i det nederlandske innenriksdepartementet. Tallene (70 prosent lavere driftskostnader i Aarhus, over 15 millioner euro spart i Schleswig-Holstein) er gjengitt fra lenkede kilder og ikke kontrollert. Henger sammen med K172 og K173
+- id: K181
+  tittel: CycloneDX Bill of Materials Standard (ECMA-424)
+  avsender: OWASP Foundation og Ecma International TC54
+  lenke: https://cyclonedx.org/
+  kildetype: Standard, rammeverk og lisenser
+  opphav: Internasjonalt
+  tema:
+  - Sikkerhet og leveransekjede
+  - Metadata og kataloger
+  sprak: Engelsk
+  prioritet: Høy
+  status: Gjeldende
+  relevans: Åpen standard for stykklister (SBOM, VEX, AI/ML-BOM m.fl.) som kan brukes til å dokumentere hvilke komponenter en løsning består av; aktuell for flere av punktene under «Hva må dere ha kontroll på?» i utkastet til nasjonal veileder
+  merknad: Foreslått i innspill til veilederen sammen med SPDX (K041)
+- id: K182
+  tittel: ENISA Technical Advisory for Software Bill of Materials
+  avsender: ENISA
+  lenke: https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials
+  kildetype: Veiledning og praksis
+  opphav: EU
+  tema:
+  - Sikkerhet og leveransekjede
+  sprak: Engelsk
+  prioritet: Høy
+  status: Gjeldende
+  relevans: Praktisk veiledning fra oktober 2026 om å innføre SBOM, med arkitektur og dataflyt, trusselmodell og tiltak; relevant referanse for veilederen selv om ENISA retter den mot privat sektor
+  merknad: Publisert 22. oktober 2026. ENISA oppgir privat sektor, særlig små og mellomstore virksomheter, som målgruppe. Foreslått i innspill til veilederen
+- id: K183
+  tittel: Joint Advisory on the Use of Frontier AI Models for Code Review
+  avsender: ENISA og CERT-EU
+  lenke: https://www.enisa.europa.eu/publications/joint-advisory-on-the-use-of-frontier-ai-models-for-code-review
+  kildetype: Rapport og analyse
+  opphav: EU
+  tema:
+  - KI
+  - Sikkerhet og leveransekjede
+  sprak: Engelsk
+  prioritet: Middels
+  status: Gjeldende
+  relevans: Eksperiment med KI-modeller til sikkerhetsgjennomgang av åpen kildekode som EU-institusjonene forvalter; relevant for hvordan KI kan brukes i kodegjennomgang, og for spørsmålet om kode som er både skrevet og gjennomgått av KI
+  merknad: Publisert 12. november 2026. Foreslått i innspill til veilederen, med en tilleggsvurdering om at bruk av KI til å skrive og gjennomgå kode bør dokumenteres i SBOM
+- id: K184
+  tittel: 'Securing the Software Supply Chain: Recommended Practices for Managing Open Source Software and Software Bill of Materials'
+  avsender: Enduring Security Framework (ESF), via CISA
+  lenke: https://www.cisa.gov/topics/information-communications-technology-supply-chain-security/sbom/resources-library
+  kildetype: Veiledning og praksis
+  opphav: Internasjonalt
+  tema:
+  - Sikkerhet og leveransekjede
+  - Styring og organisering
+  - Bruk og vurdering
+  sprak: Engelsk
+  prioritet: Middels
+  status: Gjeldende
+  relevans: Amerikansk veileder fra en sektorovergripende arbeidsgruppe om å styre bruk av åpen kildekode og SBOM; kapittel 3 og figur 1 om et internt, sikret repository for godkjente åpne komponenter viser hvordan en virksomhet kan få systematisk kontroll på hva den tar i bruk
+  merknad: Lenken går til CISAs SBOM-bibliotek, der dokumentet står som «ESF:…» med årstallet 2024. PDF-en ligger på media.defense.gov og er datert desember 2023. Foreslått i innspill til veilederen
