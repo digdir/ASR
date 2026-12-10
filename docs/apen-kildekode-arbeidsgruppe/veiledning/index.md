@@ -56,7 +56,7 @@ For virksomhetene betyr dette først og fremst tre ting: **bruk åpne løsninger
 
 Åpen kildekode betyr ikke at programvaren er uten kostnader. Drift, forvaltning og videreutvikling må fortsatt finansieres.
 
-For offentlig sektor bør åpen kildekode ses som en del av hele livsløpet til digitale løsninger – fra valg og anskaffelse til utvikling, deling, drift, videreutvikling og bidrag tilbake til fellesskapet.
+For offentlig sektor bør åpen kildekode ses som en del av hele livsløpet til digitale løsninger – fra valg og anskaffelse til utvikling, deling, drift, videreutvikling og bidrag tilbake til fellesskapet. Mye av programvaren som benyttes i offentlige etater ikke automatisk er gjenbrukbar "på utsiden" siden den er spesialtilpasset for å støtte interne prosesser. Dette betyr ikke at det ikke er verdifullt å publisere den åpent. Dette omtales ofte som "coding in the open". At innbyggerne kan se på koden og dermed ettergå hvordan de ulike etatene utfører oppgavene sine kan være et viktig tiltak for å skape tillit.
 
 <a id="hva-er-det-forsvarlig-å-dele"></a>
 ## Hva er det forsvarlig å dele?
