@@ -545,7 +545,7 @@
   status: Gjeldende
   relevans: Relevant som eksempel på nasjonal lisensveiledning for offentlig sektor
 - id: K041
-  tittel: SPDX (ISO/IEC 5962)
+  tittel: SPDX (ISO/IEC 5962:2026)
   avsender: SPDX / Linux Foundation
   lenke: https://spdx.dev/use/specifications/
   kildetype: Standard, rammeverk og lisenser
@@ -557,7 +557,7 @@
   prioritet: Høy
   status: Gjeldende
   relevans: Åpen standard for programvarestykklister (SBOM) og lisensdata, som kan brukes til å dokumentere komponenter, lisenser og opphav i programvareleveranser; aktuell for flere av punktene under «Hva må dere ha kontroll på?» i utkastet til nasjonal veileder
-  merknad: Innspill til veilederen oppgir ISO/IEC 5962:2026, mens SPDX' spesifikasjonsside (sist oppdatert august 2025) oppgir ISO/IEC 5962:2021. Sjekk gjeldende utgave på iso.org før årstall tas inn. CycloneDX (K181) er det andre SBOM-formatet som nevnes i innspillet
+  merknad: ISO/IEC 5962:2026 (utgave 2, publisert desember 2026, https://www.iso.org/standard/93810.html) tilsvarer SPDX 3.0 og erstatter ISO/IEC 5962:2021 (SPDX 2.2.1), som er trukket tilbake. SPDX' egen spesifikasjonsside viste fortsatt 2021-utgaven da dette ble sjekket i desember 2026. CycloneDX (K181) er det andre SBOM-formatet som nevnes i innspillet
 - id: K042
   tittel: Find and compare software licenses
   avsender: Interoperable Europe Portal
