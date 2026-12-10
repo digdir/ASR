@@ -2390,3 +2390,18 @@
   status: Gjeldende
   relevans: Amerikansk veileder fra en sektorovergripende arbeidsgruppe om å styre bruk av åpen kildekode og SBOM; kapittel 3 og figur 1 om et internt, sikret repository for godkjente åpne komponenter viser hvordan en virksomhet kan få systematisk kontroll på hva den tar i bruk
   merknad: Lenken går til CISAs SBOM-bibliotek, der dokumentet står som «ESF:…» med årstallet 2024. PDF-en ligger på media.defense.gov og er datert desember 2023. Foreslått i innspill til veilederen
+- id: K185
+  tittel: Open Source @ Equinor
+  avsender: Equinor
+  lenke: https://opensource.equinor.com/
+  kildetype: Eksempel og initiativ
+  opphav: Norge
+  tema:
+  - Deling og publisering
+  - Bidrag og bærekraft
+  - Styring og organisering
+  sprak: Engelsk
+  prioritet: Middels
+  status: Gjeldende
+  relevans: Equinors strategi for åpen kildekode, begrunnet med samarbeid, kunnskapsdeling, mindre leverandøravhengighet og å bidra tilbake til prosjektene de selv bruker; norsk eksempel på en stor virksomhet med statlig eierskap som publiserer og bidrar systematisk
+  merknad: Siden er kort og har ingen prosjektliste eller felles lisensregler; hvert prosjekt velger selv lisens. Kode og prosjekter ligger på https://github.com/equinor
