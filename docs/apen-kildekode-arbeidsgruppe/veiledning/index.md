@@ -50,7 +50,7 @@ For virksomhetene betyr dette først og fremst tre ting: **bruk åpne løsninger
 <a id="hva-mener-vi-med-apen-kildekode"></a>
 ## Hva mener vi med åpen kildekode?
 
-Åpen kildekode er programvare der kildekoden er tilgjengelig, og der en åpen lisens gir rett til å bruke, studere, endre og dele programvaren og kildekoden videre. Dette bygger på definisjonen fra [Open Source Initiative (OSI)](https://opensource.org/osd/).
+"Åpen kildekode" kan bety at kildekoden er publisert åpent, men at gjenbruk begrenses av lisenser eller nødvendige proprietære tillegsverktøy. Vi velger her å bygge på definisjonen fra [Open Source Initiative (OSI)](https://opensource.org/osd/), dvs programvare der kildekoden er tilgjengelig, og der en åpen lisens gir rett til å bruke, studere, endre og dele programvaren og kildekoden videre. En annen benevnelse på dette er "fri programvare".
 
 Åpen kildekode må ikke forveksles med åpne standarder. **Åpne standarder beskriver hvordan systemer og løsninger kan samhandle, mens åpen kildekode handler om tilgang til og rettigheter til selve programvaren og kildekoden.** De to utfyller ofte hverandre.
 
