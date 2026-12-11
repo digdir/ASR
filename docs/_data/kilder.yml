@@ -18,7 +18,8 @@
 #               Bidrag og bærekraft, Anskaffelser, Lisenser og rettigheter,
 #               Sikkerhet og leveransekjede, Digital suverenitet, KI, Finansiering,
 #               Metadata og kataloger, Eksempler fra offentlig sektor
-#   sprak       språket kilden er skrevet på
+#   sprak       ett språk: det kilden er skrevet på, slik den er lenket (Norsk, Engelsk, Svensk,
+#               Dansk, Finsk, Fransk osv.). Finnes kilden på flere språk, oppgi språket på lenken
 #   prioritet   Høy | Middels | Lav
 #   status      Gjeldende | Utløpt | Arkivert | Historisk
 #   relevans    én eller to setninger om hvorfor kilden er relevant
@@ -123,7 +124,7 @@
   tema:
   - Styring og organisering
   - Eksempler fra offentlig sektor
-  sprak: Dansk/svensk/finsk
+  sprak: Engelsk
   prioritet: Høy
   status: Gjeldende
   relevans: Nordisk referanse for hvordan desentralisert, bottom-up innføring av open source skjer i offentlig sektor
@@ -540,7 +541,7 @@
   opphav: Europa (land)
   tema:
   - Lisenser og rettigheter
-  sprak: Fransk/engelsk
+  sprak: Fransk
   prioritet: Lav
   status: Gjeldende
   relevans: Relevant som eksempel på nasjonal lisensveiledning for offentlig sektor
@@ -917,7 +918,7 @@
   tema:
   - Styring og organisering
   - Deling og publisering
-  sprak: Fransk/engelsk
+  sprak: Engelsk
   prioritet: Høy
   status: Gjeldende
   relevans: Viser hvordan statlig enhet organiserer bruk og publisering av åpen kildekode i offentlig forvaltning
@@ -1167,7 +1168,7 @@
   opphav: Norden
   tema:
   - Anskaffelser
-  sprak: Dansk/svensk/finsk
+  sprak: Engelsk
   prioritet: Høy
   status: Gjeldende
   relevans: Konkret nordisk anskaffelseserfaring fra finske kommuner, med praktiske og juridiske grep for open source i anskaffelser
@@ -1337,7 +1338,7 @@
   opphav: Europa (land)
   tema:
   - Eksempler fra offentlig sektor
-  sprak: Fransk/engelsk
+  sprak: Fransk
   prioritet: Lav
   status: Gjeldende
   relevans: Løpende fagoppdateringer fra fransk offentlig forvaltning om åpen kildekode
@@ -1350,7 +1351,7 @@
   tema:
   - Styring og organisering
   - Eksempler fra offentlig sektor
-  sprak: Dansk/svensk/finsk
+  sprak: Engelsk
   prioritet: Middels
   status: Gjeldende
   relevans: Innsikt i nasjonale forutsetninger for vellykket open source-bruk
@@ -1932,7 +1933,7 @@
   - Digital suverenitet
   - Styring og organisering
   - Eksempler fra offentlig sektor
-  sprak: Dansk/svensk/finsk
+  sprak: Engelsk
   prioritet: Lav
   status: Gjeldende
   relevans: Relevant eksempel på nasjonal pilotering av LibreOffice og digital autonomi i offentlig sektor
@@ -2141,7 +2142,7 @@
   tema:
   - Bruk og vurdering
   - Metadata og kataloger
-  sprak: Fransk/engelsk
+  sprak: Fransk
   prioritet: Middels
   status: Gjeldende
   relevans: Modell for nasjonalt katalog over anbefalt fri programvare i offentlig sektor
