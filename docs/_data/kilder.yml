@@ -2406,3 +2406,75 @@
   status: Gjeldende
   relevans: Equinors strategi for åpen kildekode, begrunnet med samarbeid, kunnskapsdeling, mindre leverandøravhengighet og å bidra tilbake til prosjektene de selv bruker; norsk eksempel på en stor virksomhet med statlig eierskap som publiserer og bidrar systematisk
   merknad: Siden er kort og har ingen prosjektliste eller felles lisensregler; hvert prosjekt velger selv lisens. Kode og prosjekter ligger på https://github.com/equinor
+- id: K186
+  tittel: Vrijgeven van de broncode van overheidssoftware
+  avsender: Staatssecretaris van Binnenlandse Zaken en Koninkrijksrelaties (Nederland)
+  lenke: https://www.tweedekamer.nl/kamerstukken/brieven_regering/detail?id=2020Z06975&did=2020D14886
+  kildetype: Strategi og policy
+  opphav: Europa (land)
+  tema:
+  - Deling og publisering
+  - Styring og organisering
+  sprak: Nederlandsk
+  prioritet: Middels
+  status: Gjeldende
+  relevans: Brevet til Tweede Kamer som innfører prinsippet «open, tenzij» for nederlandsk statsforvaltning, altså at kildekode skal gjøres åpen med mindre det finnes gode grunner til å la være; selve kilden til prinsippet, og en nær parallell til «åpen som standard»
+  merknad: Kamerbrief fra 17. april 2020, Kamerstuk 26 643 nr. 676, signert av statssekretær R.W. Knops. Begrunnelsen og arbeidsplanen står i vedlegget (K187). Oppfølgingen er beskrevet i K188, K189 og K190
+- id: K187
+  tittel: Overwegingen bij «open, tenzij» en aanpak open source 2020–2021
+  avsender: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (Nederland)
+  lenke: https://www.eerstekamer.nl/overig/20200417/overwegingen_bij_open_tenzij_en/meta
+  kildetype: Strategi og policy
+  opphav: Europa (land)
+  tema:
+  - Deling og publisering
+  - Styring og organisering
+  sprak: Nederlandsk
+  prioritet: Middels
+  status: Gjeldende
+  relevans: Vedlegget til brevet som innfører «open, tenzij» (K186), med vurderingene bak prinsippet og plan for arbeidet med åpen kildekode i 2020–2021
+  merknad: Lenken går til metadatasiden hos Eerste Kamer, der PDF-en ligger. Innholdet i PDF-en er ikke lest ved registreringen
+- id: K188
+  tittel: 'Opensourcewerken: de vrijblijvendheid voorbij'
+  avsender: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (Nederland)
+  lenke: https://open.overheid.nl/documenten/ronl-11418083f5e2244a462069137d519ef852237b3f
+  kildetype: Rapport og analyse
+  opphav: Europa (land)
+  tema:
+  - Deling og publisering
+  - Styring og organisering
+  - Bruk og vurdering
+  sprak: Nederlandsk
+  prioritet: Middels
+  status: Gjeldende
+  relevans: Rapport om hvordan «open, tenzij» kan gjennomføres i praksis, med et vurderingsskjema (afwegingskader) for når kode skal åpnes; påpeker at prinsippet i liten grad er fulgt, og la grunnlaget for programkontoret for åpen kildekode (OSPO) i innenriksdepartementet
+  merknad: Publisert 13. september 2022, 62 sider. Lå tidligere på rijksoverheid.nl, men den adressen gir nå 404; dokumentet er flyttet til open.overheid.nl. Rapporten peker på at kildekode er offentlig informasjon som faller inn under Wet open overheid (Woo)
+- id: K189
+  tittel: 'Kamerstuk 26 643, nr. 1057: Kamerbrief over digitale gemeenschapsgoederen'
+  avsender: Staatssecretaris van Binnenlandse Zaken en Koninkrijksrelaties (Nederland)
+  lenke: https://zoek.officielebekendmakingen.nl/kst-26643-1057.html
+  kildetype: Strategi og policy
+  opphav: Europa (land)
+  tema:
+  - Styring og organisering
+  - Bidrag og bærekraft
+  - Deling og publisering
+  sprak: Nederlandsk
+  prioritet: Middels
+  status: Gjeldende
+  relevans: Beskriver oppfølgingen av «open, tenzij» med et rammeverk for gjennomføring (K188) og opprettelsen av et programkontor for åpen kildekode (OSPO) hos CIO i innenriksdepartementet; viser hvordan prinsippet ble fulgt opp med organisering
+  merknad: Kamerbrief datert 7. juli 2023, signert av statssekretær A.C. van Huffelen. Nevner også at krav om innsyn i kildekode etter Woo øker
+- id: K190
+  tittel: 'Kamerstuk 26 643, nr. 1371: Verzamelbrief Digitalisering Q2 2025'
+  avsender: Staatssecretaris van Binnenlandse Zaken en Koninkrijksrelaties (Nederland)
+  lenke: https://zoek.officielebekendmakingen.nl/kst-26643-1371.html
+  kildetype: Strategi og policy
+  opphav: Europa (land)
+  tema:
+  - Deling og publisering
+  - Lisenser og rettigheter
+  sprak: Nederlandsk
+  prioritet: Lav
+  status: Gjeldende
+  relevans: Bekrefter at «open, tenzij» fortsatt gjelder, og knytter unntakene («tenzij») til unntaksgrunnene i Wet open overheid fordi kildekode er offentlig informasjon; relevant for hvordan unntak fra åpen kode kan begrunnes i innsynsregelverket
+  merknad: Samlebrev om digitalisering datert 11. juli 2025. Det relevante står i avsnitt 2.1.2, om motie Six Dijkstra og Buijsse
