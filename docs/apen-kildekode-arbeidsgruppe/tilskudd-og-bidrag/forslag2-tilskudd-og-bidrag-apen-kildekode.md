@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Hvordan kan vi bidra? (forslag 2)
+title: Hvordan kan vi bidra? (forslag 2, arkivert)
 description: Begrunnelse og mulige tiltak for tilskudd og bidrag til åpen kildekode
 ---
 
@@ -25,6 +25,8 @@ description: Begrunnelse og mulige tiltak for tilskudd og bidrag til åpen kilde
 </aside>
 
 <div class="ak-guide-body" markdown="1">
+
+> **Arkivert:** Denne siden er arkivert og oppdateres ikke lenger, så innholdet kan være utdatert. Gjeldende versjon er [Hvordan kan vi bidra?](index.md). Alle endringer skal gjøres der.
 
 > **Arbeidsnotat, forslag 2:** 23. september 2026 / Morten G: Dette er en forenklet og mer overordnet versjon av [forslag 1](forslag-tilskudd-og-bidrag-apen-kildekode.md). Tiltakene på siden er **mulige tiltak**. Arbeidsgruppen har ikke vurdert eller prioritert dem ennå...
 

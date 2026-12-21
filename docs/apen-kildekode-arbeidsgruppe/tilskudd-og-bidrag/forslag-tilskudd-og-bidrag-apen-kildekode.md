@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Hvordan kan vi bidra?
+title: Hvordan kan vi bidra? (forslag 1, arkivert)
 description: Tiltak, tilskudd og bidrag til åpen kildekode
 ---
 
@@ -29,6 +29,8 @@ description: Tiltak, tilskudd og bidrag til åpen kildekode
 </aside>
 
 <div class="ak-guide-body" markdown="1">
+
+> **Arkivert:** Denne siden er arkivert og oppdateres ikke lenger, så innholdet kan være utdatert. Gjeldende versjon er [Hvordan kan vi bidra?](index.md). Alle endringer skal gjøres der.
 
 <a id="tiltak-tilskudd-og-bidrag-til-apen-kildekode"></a>
 ## Tiltak, tilskudd og bidrag til åpen kildekode
