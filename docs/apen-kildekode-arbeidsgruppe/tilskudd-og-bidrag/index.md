@@ -122,15 +122,17 @@ Her har virksomheten selv ansvaret. Mye av bidraget handler om hvordan vi bestil
 
 | Form | Hva det kan være | Passer særlig når |
 | --- | --- | --- |
-| **Tid og kompetanse** | Feilretting, dokumentasjon, testing, kodegjennomgang, melde feil og sårbarheter på en god måte | Virksomheten har egne utviklere og bruker komponenten mye |
+| **Tid og kompetanse** | Feilretting, dokumentasjon, testing, kodegjennomgang, melde feil og sårbarheter på en god måte. Også arbeid som ikke er kode: drive fellesskapet rundt prosjektet, lære opp nye bidragsytere, holde kurs og jobbe med sikkerhet | Virksomheten har egne utviklere og bruker komponenten mye |
 | **Anskaffelser** | Kjøpe vedlikehold, support og sikkerhetsarbeid, og stille krav om oversikt over avhengigheter og om at forbedringer bidras tilbake | Løsningen utvikles, leveres eller driftes av en leverandør |
-| **Samarbeid** | Spleiselag, brukerfellesskap og felles forvaltning av løsninger flere bruker | Flere virksomheter bruker samme løsning |
-| **Infrastruktur** | Speiling av pakkeregistre, kodeplattformer, bygg- og testmiljøer | Virksomheten har driftsmiljø og kompetanse til å levere tjenester til andre |
+| **Samarbeid** | Spleiselag, brukerfellesskap og felles forvaltning av løsninger flere bruker. Støtte eller være vertskap for utviklersamlinger, hackathons, kurs og brukermøter | Flere virksomheter bruker samme løsning, eller virksomheten har lokaler og fagmiljø å by på |
+| **Infrastruktur** | Speiling av pakkeregistre, kodeplattformer, bygg- og testmiljøer, og drift av andre tjenester prosjektene er avhengige av | Virksomheten har driftsmiljø og kompetanse til å levere tjenester til andre |
 | **Penger** | Medlemskap i stiftelser, sponsing, tilskudd eller en felles finansieringsordning | Prosjektet mangler folk og midler, og det finnes en mottaker som kan ta imot |
 
 Formene kan kombineres. En virksomhet kan for eksempel gi egne utviklere tid til å bidra, og samtidig stille krav til leverandørene sine.
 
-Penger er ikke nødvendigvis det viktigste. For mange prosjekter er mangel på folk et like stort problem som mangel på penger. Direkte pengestøtte er dessuten det som krever flest avklaringer i offentlig sektor.
+Penger er ikke nødvendigvis det viktigste. For mange prosjekter er mangel på folk et like stort problem som mangel på penger. Særlig mangler de minste miljøene ofte folk til arbeid som ikke er kode, som å drive fellesskapet, lære opp nye bidragsytere og jobbe med sikkerhet. Direkte pengestøtte er dessuten det som krever flest avklaringer i offentlig sektor.
+
+Mye av det som holder åpne prosjekter i gang, drives på dugnad. Det gjelder utviklersamlinger, hackathons, kurs og brukermøter, men også tjenester som må være oppe hele døgnet, som pakkeregistre, byggemiljøer og nettsider. Her kan offentlig sektor bidra med lokaler, drift og betaling, ikke bare med kode.
 
 Anskaffelser kan derimot være et av de sterkeste virkemidlene. Offentlig sektor kjøper IT for store beløp hvert år. Små endringer i hva vi ber om når vi kjøper, kan derfor få stor samlet effekt.
 
@@ -166,6 +168,7 @@ Disse tiltakene kan ha stor effekt, men krever politiske, juridiske og økonomis
 
 - **En nasjonal eller tverroffentlig finansieringsordning** for kritiske åpne komponenter. Den kan finansiere vedlikehold og sikkerhet i komponenter som ingen enkeltvirksomhet har ansvar for. Den krever budsjett, regelverk, kriterier for tildeling og noen som forvalter ordningen.
 - **En felles modell for vedlikehold** av åpne løsninger som flere offentlige virksomheter er avhengige av. For eksempel at én virksomhet får ansvar og budsjett for å forvalte en løsning på vegne av flere.
+- **En fast andel av IT-budsjettet:** Virksomheter setter av en fast andel av IT-budsjettet til vedlikehold av åpne komponenter de er avhengige av, for eksempel 0,5 til 1 prosent. Andelen er bare et eksempel for å vise omfanget, ikke et forslag til nivå. Tiltaket gjelder penger, ikke arbeidstid (se tiltak A). Det gjør bidragene forutsigbare og enkle å budsjettere. Det må avklares hva pengene kan brukes til, og hvem som kan motta dem.
 - **Norsk deltakelse i europeiske samarbeid:** Norge er observatør i [Digital Commons EDIC](https://digital-commons-edic.eu/news/2026-10-27-assembly-decisions/), der europeiske land samarbeider om åpne og gjenbrukbare digitale løsninger. Arbeidsgruppen bør undersøke hvordan Norge kan bruke observatørrollen til å dele erfaringer og følge arbeidet med blant annet vedlikehold og finansiering av kritiske åpne komponenter.
 
 Å opprette en ny tilskuddsordning er en omfattende prosess med behandling på høyt politisk nivå. Ordningen trenger hjemmel, budsjett, regelverk og en forvaltning som følger opp tildelinger og rapportering. Det bør derfor først undersøkes om behovet kan dekkes med eksisterende virkemidler, for eksempel anskaffelser. Erfaringer fra Tyskland viser at det er mulig (se under).
@@ -180,7 +183,7 @@ Disse tiltakene kan ha stor effekt, men krever politiske, juridiske og økonomis
 - **Kommunesamarbeid:** eVaka (Finland), Signalen (Nederland) og Decidim (Spania) er eksempler på at flere kommuner finansierer og forvalter en åpen løsning sammen.
   *Lærdom:* Felles eierskap og felles finansiering gjør at løsningen lever videre etter at det første prosjektet er ferdig.
 - **Næringslivet, Open Source Pledge:** Selskaper forplikter seg til å betale minst 2 000 dollar per utvikler per år til åpen kildekode-prosjekter.
-  *Lærdom:* Tallet kan være et nyttig sammenligningsgrunnlag for hva et rimelig bidrag er.
+  *Lærdom:* Tallet kan være et nyttig sammenligningsgrunnlag for hva et rimelig bidrag er, for eksempel hvis virksomheter skal sette av en fast andel av IT-budsjettet (se tiltak C).
 
 <a id="sporsmal-som-ma-avklares"></a>
 ## Spørsmål som må avklares
@@ -199,7 +202,7 @@ Før tiltak kan anbefales, må blant annet dette avklares:
 
 Dette kan være aktuelle neste steg for arbeidsgruppen:
 
-1. **Kartlegge** hvilke åpne komponenter noen offentlige virksomheter har felles, og hvilke av dem som er kritiske. Det gir et faktagrunnlag for å velge hvor bidrag bør settes inn.
+1. **Kartlegge** hvilke åpne komponenter noen offentlige virksomheter har felles, og hvilke av dem som er kritiske. Det gir et faktagrunnlag for å velge hvor bidrag bør settes inn. Oversikten bør lages med innspill fra miljøene som utvikler og vedlikeholder komponentene, siden de vet best hvor behovet er størst.
 2. **Prøve ut** ett eller to tiltak i en avgrenset pilot, for eksempel en felles vedlikeholdsavtale eller arbeidstid til bidrag for 5–10 felles komponenter. En pilot gir erfaring med de praktiske og juridiske spørsmålene før noe gjøres i større skala.
 3. **Lage en kort veiledning** for hvordan virksomheter kan gi ansatte tid til å bidra. Dette er et av de enkleste tiltakene, og en veiledning kan fjerne usikkerheten om hva som er lov.
 4. **Utrede** om en felles finansieringsmodell kan etableres innenfor eksisterende virkemidler, med Sovereign Tech Agency som ett av eksemplene.
