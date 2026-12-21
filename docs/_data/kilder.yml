@@ -2478,3 +2478,18 @@
   status: Gjeldende
   relevans: Bekrefter at «open, tenzij» fortsatt gjelder, og knytter unntakene («tenzij») til unntaksgrunnene i Wet open overheid fordi kildekode er offentlig informasjon; relevant for hvordan unntak fra åpen kode kan begrunnes i innsynsregelverket
   merknad: Samlebrev om digitalisering datert 11. juli 2025. Det relevante står i avsnitt 2.1.2, om motie Six Dijkstra og Buijsse
+- id: K191
+  tittel: 'Skiftende skydekke: En Skate-rapport om endringsevne i bruken av skytjenester'
+  avsender: Digitaliseringsdirektoratet (Skate)
+  lenke: https://www.digdir.no/digitalisering-og-samordning/skiftende-skydekke/8337
+  kildetype: Rapport og analyse
+  opphav: Norge
+  tema:
+  - Digital suverenitet
+  - Styring og organisering
+  - Anskaffelser
+  sprak: Norsk
+  prioritet: Høy
+  status: Gjeldende
+  relevans: Tverrsektoriell rapport fra Skate om hvordan offentlige virksomheter kan beholde evnen til å bytte skytjenester og leverandør, med exit-strategi, beredskapsplaner og en modell for exit-kostnader; anbefaler i større grad å bruke åpne standarder og åpen kildekode på viktige områder, og gir et norsk grunnlag for å knytte åpen kildekode til digital suverenitet og mindre leverandørbinding
+  merknad: Publisert 18. august 2026. Laget av en arbeidsgruppe som Skate satte ned i desember 2025, med deltakere fra Digdir, Skatteetaten, KS, Norsk Helsenett og to kommuner, og en referansegruppe fra blant annet NSM, NAV og Oslo kommune. Rapporten er delt på flere sider. Åpen kildekode omtales mest i oppsummeringen, i delen om langt perspektiv (portable alternativer og PaaS basert på åpen kildekode) og i vedlegget om utviklingen i EU (EuroStack, Digital Commons EDIC, SIMPL). Sluttrapporten kan lastes ned som PDF fra oppsummeringssiden (https://www.digdir.no/digitalisering-og-samordning/oppsummering-av-rapporten/8352). Henger sammen med K015 (CADA), K033 (Data Act), K020 (Simpl) og K022 (Digital Commons EDIC)
