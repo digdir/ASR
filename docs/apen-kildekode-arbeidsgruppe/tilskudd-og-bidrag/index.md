@@ -16,6 +16,7 @@ description: Begrunnelse og mulige tiltak for tilskudd og bidrag til åpen kilde
   <li><a href="#ulike-nivaer">Ulike nivåer, ulike behov</a></li>
   <li><a href="#mater-a-bidra-pa">Måter å bidra på</a></li>
   <li><a href="#mulige-tiltak">Mulige tiltak</a></li>
+  <li><a href="#bagatellmessig-stotte">Eksempel: bagatellmessig støtte</a></li>
   <li><a href="#laerdom-fra-andre">Hva kan vi lære av andre?</a></li>
   <li><a href="#sporsmal-som-ma-avklares">Spørsmål som må avklares</a></li>
   <li><a href="#mulige-neste-steg">Mulige neste steg</a></li>
@@ -173,6 +174,31 @@ Disse tiltakene kan ha stor effekt, men krever politiske, juridiske og økonomis
 
 Å opprette en ny tilskuddsordning er en omfattende prosess med behandling på høyt politisk nivå. Ordningen trenger hjemmel, budsjett, regelverk og en forvaltning som følger opp tildelinger og rapportering. Det bør derfor først undersøkes om behovet kan dekkes med eksisterende virkemidler, for eksempel anskaffelser. Erfaringer fra Tyskland viser at det er mulig (se under).
 
+<a id="bagatellmessig-stotte"></a>
+### Eksempel på en mulighet: små tilskudd som bagatellmessig støtte
+
+Noen ganger er det mest praktisk å gi et mindre pengebeløp direkte til dem som vedlikeholder en komponent. Da kan reglene om bagatellmessig støtte være en mulig vei.
+
+> **NB! Må vurderes av jurist:** Dette er en forenklet forklaring og ikke juridisk rådgivning. Arbeidsgruppen har ikke fått teksten juridisk kvalitetssikret. Virksomheter som vurderer slik støtte, må få en jurist til å vurdere det konkrete tilfellet og sjekke gjeldende regler og beløpsgrenser.
+
+**Hva er det?** EØS-avtalen forbyr i utgangspunktet offentlig støtte som kan vri konkurransen mellom foretak. Slik støtte må normalt meldes til EFTAs overvåkingsorgan (ESA) på forhånd. Bagatellmessig støtte er beløp som er så små at de regnes som ufarlige for konkurransen. De kan derfor gis uten å meldes til ESA ([regjeringens veileder](https://www.regjeringen.no/globalassets/departementene/nfd/dokumenter/veiledninger/veiledning-om-offentlig-stotte-17.12.25.pdf)).
+
+**Hva er hovedreglene?**
+
+- **Beløpsgrense:** Et foretak kan få inntil 300 000 euro over tre år, rundt 3,5 millioner kroner. De tre årene regnes løpende, fra dato til dato. Grensen gjelder samlet fra hele det offentlige, og som hovedregel for hele konsernet ([veilederen](https://www.regjeringen.no/globalassets/departementene/nfd/dokumenter/veiledninger/veiledning-om-offentlig-stotte-17.12.25.pdf), [Forskningsrådet](https://www.forskningsradet.no/statsstotte/bagatellmessig-stotte/)).
+- **Oversikt:** Den som gir støtte, må kontrollere hvor mye bagatellmessig støtte mottakeren har fått fra før, og opplyse skriftlig om at tilskuddet er slik støtte ([veilederen](https://www.regjeringen.no/globalassets/departementene/nfd/dokumenter/veiledninger/veiledning-om-offentlig-stotte-17.12.25.pdf)).
+- **Registrering:** Fra 2026 skal alle tildelinger registreres i Støtteregisteret innen 20 virkedager, uansett beløp ([veilederen](https://www.regjeringen.no/globalassets/departementene/nfd/dokumenter/veiledninger/veiledning-om-offentlig-stotte-17.12.25.pdf), [Brønnøysundregistrene](https://www.brreg.no/om-oss/registrene-vare/om-stotteregisteret/)). Registeret gir åpenhet om støtte som er gitt. Det er ikke en kilde til finansiering.
+
+**Hvordan kan det brukes?** Et tenkt eksempel: Flere offentlige virksomheter er avhengige av en åpen komponent som vedlikeholdes av et lite selskap. En av dem gir et avgrenset tilskudd til sikkerhetsoppdateringer og bedre dokumentasjon. Dette kan også prøves ut i en pilot.
+
+**Når er det ikke aktuelt?**
+
+- Når det offentlige kjøper vedlikehold på markedsvilkår, for eksempel etter en konkurranse. Det er normalt ikke statsstøtte, men anskaffelsesregelverket gjelder ([veilederen](https://www.regjeringen.no/globalassets/departementene/nfd/dokumenter/veiledninger/veiledning-om-offentlig-stotte-17.12.25.pdf)).
+- Når mottakeren ikke driver økonomisk virksomhet. Det er aktiviteten som avgjør, ikke om mottakeren er et selskap, en stiftelse eller en frivillig organisasjon ([veilederen](https://www.regjeringen.no/globalassets/departementene/nfd/dokumenter/veiledninger/veiledning-om-offentlig-stotte-17.12.25.pdf)).
+- Når behovet er stort eller varig. Da trengs det andre løsninger, som en anskaffelse, felles forvaltning eller en egen finansieringsordning.
+
+Reglene løser bare spørsmålet om statsstøtte. Virksomheten må fortsatt ha budsjett og myndighet til å gi tilskudd.
+
 <a id="laerdom-fra-andre"></a>
 ## Hva kan vi lære av andre?
 
@@ -192,7 +218,7 @@ Før tiltak kan anbefales, må blant annet dette avklares:
 
 1. **Hva er kritisk?** Hvilke åpne komponenter er offentlig sektor mest avhengig av, og hvilke er mest sårbare? Uten en slik oversikt vet vi ikke hvor bidrag gir mest effekt.
 2. **Hvem kan motta støtte?** Enkeltpersoner, prosjekter, stiftelser eller leverandører? Mange prosjekter har ingen juridisk enhet og drives av personer i flere land. Det gjør det vanskelig å betale dem på en ryddig måte. Mellomledd som stiftelser eller Open Source Collective kan være en løsning.
-3. **Hvilket regelverk gjelder?** Kjøp av tjenester må følge anskaffelsesregelverket. Støtte til en aktør som driver økonomisk virksomhet, kan være statsstøtte etter EØS-avtalen. Da gjelder egne regler, og tildelingen kan måtte registreres i Støtteregisteret.
+3. **Hvilket regelverk gjelder?** Kjøp av tjenester må følge anskaffelsesregelverket. Støtte til en aktør som driver økonomisk virksomhet, kan være statsstøtte etter EØS-avtalen. Da gjelder egne regler, og tildelingen kan måtte registreres i Støtteregisteret. Mindre beløp kan i noen tilfeller gis som [bagatellmessig støtte](#bagatellmessig-stotte). Kjøp på vanlige markedsvilkår er normalt ikke statsstøtte.
 4. **Hvordan sikrer vi varighet?** Mye offentlig finansiering er knyttet til prosjekter med en sluttdato. Åpen kildekode trenger vedlikehold så lenge den er i bruk.
 5. **Hvordan unngår vi å favorisere enkeltleverandører?** Krav og støtte må utformes slik at flere leverandører kan konkurrere, og slik at vi ikke skaper nye bindinger.
 6. **Hvordan måler vi effekt?** For eksempel færre alvorlige sårbarheter, raskere oppdateringer, flere aktive vedlikeholdere eller mer gjenbruk.
@@ -241,6 +267,9 @@ Dette kan være aktuelle neste steg for arbeidsgruppen:
 
 - [Statens standardavtaler (SSA)](https://www.anskaffelser.no/avtaler-og-regelverk/statens-standardavtaler-ssa) – kontrakter for utvikling, vedlikehold og drift
 - [Brønnøysundregistrene: Om Støtteregisteret](https://www.brreg.no/om-oss/registrene-vare/om-stotteregisteret/) – krav om registrering av statsstøtte
+- [Regjeringen: Veiledning om hva som skal registreres i Støtteregisteret (PDF)](https://www.regjeringen.no/globalassets/departementene/nfd/dokumenter/veiledninger/veiledning-om-offentlig-stotte-17.12.25.pdf) – hva som er statsstøtte, vilkår for bagatellmessig støtte og anbefalt fremgangsmåte
+- [Forskningsrådet: Bagatellmessig støtte](https://www.forskningsradet.no/statsstotte/bagatellmessig-stotte/) – beløpsgrense, konsernregler og krav til skriftlig informasjon
+- [Regjeringen: Nye regler for bagatellmessig støtte](https://www.regjeringen.no/no/aktuelt/nye-regler-for-bagatellmessig-stotte/id3074456/) – økt beløpsgrense og unntak fra melding til ESA
 
 </div>
 </div>
